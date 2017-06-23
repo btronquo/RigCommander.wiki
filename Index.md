@@ -30,4 +30,15 @@ Ok so now, when you start EWFB, you will see
 
 ### STEP 2 - Windows Firewall & Auth
 
+Press “Win + R” on your keyboard to open the Run dialog box, and enter any of the below commands to access the firewall of windows: 
 
+`firewall.cpl` and click on **advanced settings**
+
+Now, add Outbound rule: 
+
+` -> TCP Port 42000`
+
+Now, if you want to use a Linux to pilot your rig
+there is a very good tutorial here: https://stackoverflow.com/questions/9936986/shutdown-windows-machine-from-linux-terminal
+
+Note: if you want to use the remote shutdown/restart function, don't forget to open ` -> UDP Port 135` in your windows firewall
